@@ -1047,3 +1047,23 @@ footer a.order-btn {
     height: 110px;
   }
 }
+
+/* Stories, campus, values (2026-12-17) */
+.story-nav{position:absolute;right:4rem;top:3.2rem;display:flex;gap:2.4rem}
+.story-nav a{color:#fff;font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:1.3rem}
+.story-page{max-width:900px;margin:0 auto;padding:16rem 2.4rem 8rem;color:#444}
+.story-page h1{color:#b35400;line-height:1.2}
+.story-page figure img{width:100%;border-radius:8px}
+.story-page figcaption{text-align:center;color:#888;margin-top:1rem}
+.story-page p{font-size:1.8rem;line-height:1.85}
+.story-eyebrow{color:#e67e00;text-transform:uppercase;letter-spacing:.2em;font-weight:700}
+.story-cta{background:#fff7ec;border:1px solid #f3d9b8;border-radius:8px;padding:3rem;margin:4rem 0}
+.story-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:2.4rem;margin-top:4rem}
+.story-card{background:#fff;border-radius:8px;box-shadow:0 5px 25px rgba(0,0,0,.06);padding:2rem}
+.story-card img{width:100%;height:180px;object-fit:cover;border-radius:6px}
+.story-card h3{color:#b35400}
+.values-strip{background:#e67e00;color:#fff;padding:3.6rem 0;text-align:center}
+.values-strip ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:1.6rem 3.6rem;font-size:1.7rem;font-weight:700}
+.campus-section,.stories-teaser{background:#fff7ec;padding:10rem 0}
+.seasonal-banner{background:#fff;border:2px dashed #e67e00;border-radius:8px;padding:2.4rem;text-align:center;font-size:2rem;color:#b35400;margin:3rem auto;max-width:760px}
+@media(max-width:768px){.story-nav{right:2rem;top:2.4rem;gap:1.2rem}.story-nav a{font-size:1.1rem}}
