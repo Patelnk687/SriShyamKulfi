@@ -278,12 +278,6 @@
           <li>Budget-friendly</li>
           <li>Hygienically made with love &amp; care</li>
         </ul>
-        
-        <div class="pongal-offers" style="background:#fff7ed;color:#2a1810;border:2px solid #f97316;border-radius:16px;padding:18px;margin:18px auto;max-width:900px;text-align:center">
-          <strong>🎉 Pongal Offers till 14 Jan 2027: Milkshakes ₹40 OFF (₹150→₹110) online + in-store · Falooda ₹40 OFF (₹160→₹120) online + in-store · Hot Brownie with Ice Cream ₹100 (in-store only) · Seasonal Kulfi Slices Guava / Sapota-Chickoo / Strawberry — 2 for ₹100</strong><br/>
-          <span>பொங்கல் சலுகைகள் 14 ஜனவரி 2027 வரை: மில்க்ஷேக் ₹40 தள்ளுபடி (₹150→₹110) ஆன்லைன் + கடையில் · ஃபலூதா ₹40 தள்ளுபடி (₹160→₹120) ஆன்லைன் + கடையில் · ஹாட் பிரவுனி ஐஸ்கிரீமுடன் ₹100 (கடையில் மட்டும்) · சீசனல் குல்ஃபி ஸ்லைஸ் கொய்யா / சப்போட்டா / ஸ்ட்ராபெரி — 2 வெறும் ₹100</span><br/>
-          <a href="/order.html">Order Online</a>
-        </div>
         <div class="seasonal-banner"><strong>Seasonal Surprise:</strong> Tender Coconut Kulfi Candy — just ₹35. Now serving!</div>
       </div></div>
     </section>
@@ -1054,5 +1048,18 @@
 <div style="background:#fff;border:1px solid #eee;border-radius:12px;padding:16px">★★★★★<p>"Malai falooda was excellent!"</p><b>— Kavya Mohana</b></div>
 <div style="background:#fff;border:1px solid #eee;border-radius:12px;padding:16px">★★★★★<p>"Chocolate malai kulfi, mango, pista and rose flavours are superb. Great customer service."</p><b>— Google reviewer</b></div>
 <div style="background:#fff;border:1px solid #eee;border-radius:12px;padding:16px">★★★★★<p>"Beautiful shop, pure milk kulfi, taste the tradition."</p><b>— Google reviewer</b></div></div>
-<p style="text-align:center;margin-top:20px"><a href="https://www.google.com/search?q=SRI+SHYAM+KULFI+%26+ICE+CREAM+Coimbatore" target="_blank" style="background:#f97316;color:#fff;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:bold">Read & Write a Google Review</a></p></section><a href="order.html" style="position:fixed;bottom:18px;right:18px;background:#f97316;color:#fff;padding:14px 20px;border-radius:999px;font-weight:bold;text-decoration:none;z-index:999">Order Online</a></body>
+<p style="text-align:center;margin-top:20px"><a href="https://www.google.com/search?q=SRI+SHYAM+KULFI+%26+ICE+CREAM+Coimbatore" target="_blank" style="background:#f97316;color:#fff;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:bold">Read & Write a Google Review</a></p></section><section id="offers-optin" style="max-width:720px;margin:40px auto;padding:24px;background:#fff7ed;border:2px solid #f97316;border-radius:16px;text-align:center">
+<h2>🎁 சலுகைகள் முதலில் உங்களுக்கு! / Get Offers First!</h2>
+<p>புதிய சுவைகள், பண்டிகை சலுகைகள் மற்றும் ஸ்பெஷல் ஆஃபர்கள் WhatsApp / மின்னஞ்சலில் பெற உங்கள் விவரங்களைப் பகிரவும்.<br>Share your details to receive new flavours, festival offers and special deals on WhatsApp / email.</p>
+<input id="optinname" placeholder="Name / பெயர்" autocomplete="name" style="display:block;width:90%;margin:10px auto;padding:12px;border-radius:8px;border:1px solid #ccc">
+<input id="optinphone" placeholder="10-digit mobile number / 10 இலக்க மொபைல் எண்" inputmode="tel" autocomplete="tel" maxlength="13" style="display:block;width:90%;margin:10px auto;padding:12px;border-radius:8px;border:1px solid #ccc">
+<input id="optinemail" placeholder="Email (optional) / மின்னஞ்சல் (விருப்பம்)" inputmode="email" autocomplete="email" style="display:block;width:90%;margin:10px auto;padding:12px;border-radius:8px;border:1px solid #ccc">
+<label style="display:block;margin:12px auto;text-align:left;max-width:560px"><input type="checkbox" id="optinconsent"> ஸ்ரீ ஷ்யாம் குல்ஃபி சலுகைகளை WhatsApp / மின்னஞ்சலில் அனுப்ப ஒப்புக்கொள்கிறேன். எப்போது வேண்டுமானாலும் STOP என அனுப்பி நிறுத்தலாம்.<br>I agree to receive Sri Shyam Kulfi offers on WhatsApp / email. Reply STOP anytime to opt out.</label>
+<p id="optinmsg" style="color:#b45309;font-weight:bold"></p>
+<button type="button" onclick="sendOptin()" style="background:#25d366;color:#fff;border:none;padding:14px 28px;border-radius:999px;font-weight:bold;font-size:16px;cursor:pointer">✅ சலுகைகளுக்கு சேரவும் / Join Offers List</button>
+</section>
+<script>
+function sendOptin(){var name=document.getElementById('optinname').value.trim();var ph=document.getElementById('optinphone').value.replace(/\D/g,'');if(ph.length===12&&ph.indexOf('91')===0)ph=ph.slice(2);if(ph.length===11&&ph.charAt(0)==='0')ph=ph.slice(1);var em=document.getElementById('optinemail').value.trim();var m=document.getElementById('optinmsg');if(name.length<2){m.textContent='⚠️ தயவுசெய்து உங்கள் பெயரை உள்ளிடவும். / Please enter your name.';return}if(!/^[6-9]\d{9}$/.test(ph)){m.textContent='⚠️ சரியான 10 இலக்க மொபைல் எண்ணை உள்ளிடவும். / Please enter a valid 10-digit mobile number.';return}if(em&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){m.textContent='⚠️ சரியான மின்னஞ்சலை உள்ளிடவும். / Please enter a valid email.';return}if(!document.getElementById('optinconsent').checked){m.textContent='⚠️ சலுகைகள் பெற ஒப்புதல் பெட்டியைத் தேர்வு செய்யவும். / Please tick the consent box to receive offers.';return}var rows=['Offers Opt-in - Sri Shyam Kulfi','Name | '+name.replace(/[|\n]/g,' '),'Phone | '+ph,'Email | '+(em||'-'),'Offers Opt-in | YES - add to broadcast list','Source | Homepage'];window.open('https://wa.me/918369041340?text='+encodeURIComponent(rows.join('\n')),'_blank');m.style.color='#16a34a';m.textContent='✅ நன்றி! WhatsApp-ல் செய்தியை அனுப்பவும். / Thank you! Please press send in WhatsApp.'}
+</script>
+<a href="order.html" style="position:fixed;bottom:18px;right:18px;background:#f97316;color:#fff;padding:14px 20px;border-radius:999px;font-weight:bold;text-decoration:none;z-index:999">Order Online</a></body>
 </html>
