@@ -1067,3 +1067,17 @@ footer a.order-btn {
 .campus-section,.stories-teaser{background:#fff7ec;padding:10rem 0}
 .seasonal-banner{background:#fff;border:2px dashed #e67e00;border-radius:8px;padding:2.4rem;text-align:center;font-size:2rem;color:#b35400;margin:3rem auto;max-width:760px}
 @media(max-width:768px){.story-nav{right:2rem;top:2.4rem;gap:1.2rem}.story-nav a{font-size:1.1rem}}
+
+/* Pongal offers contrast + compact menu (2026-12-18 fix) */
+.values-strip .pongal-offers{background:#fff7ed !important;color:#2a1810 !important}
+.values-strip .pongal-offers strong,
+.values-strip .pongal-offers span{color:#2a1810 !important}
+.values-strip .pongal-offers a{color:#b35400 !important;font-weight:700;text-decoration:underline}
+#header-menu-trigger{right:16px;top:16px;width:42px;height:42px;line-height:42px;background:rgba(0,0,0,.88);border-radius:8px;z-index:900}
+#header-menu-trigger .header-menu-text{left:-62px;width:62px;background:rgba(0,0,0,.88);border-radius:8px 0 0 8px;color:#fff}
+#header-menu-trigger.opaque,#header-menu-trigger.opaque .header-menu-text{background:rgba(0,0,0,.88)}
+@media(max-width:768px){
+  #header-menu-trigger{right:12px;top:12px;transform:scale(.88);transform-origin:top right}
+  .values-strip{padding-top:6rem}
+  .values-strip .pongal-offers{margin-left:12px;margin-right:12px;padding:16px 14px;font-size:1.55rem;line-height:1.55}
+}
