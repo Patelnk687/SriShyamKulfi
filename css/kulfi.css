@@ -1085,3 +1085,22 @@ footer a.order-btn {
 /* Nav audit 2026-12-18: wrap story nav on small screens */
 .story-nav{flex-wrap:wrap;justify-content:flex-end;max-width:72vw}
 @media(max-width:768px){.story-nav{max-width:62vw;gap:.8rem 1.2rem;top:1.6rem}.story-nav a{font-size:1rem}}
+
+/* Hero brand + tagline equally prominent (2026-12-18, SSK) */
+.home-content-tablecell h1.hero-brand,
+.home-content-tablecell .hero-tagline{
+  font-family:"montserrat-bold",sans-serif;
+  font-size:clamp(4rem,8vw,7.6rem);
+  line-height:1.08;
+  letter-spacing:-.02em;
+  text-shadow:0 4px 28px rgba(0,0,0,.45);
+  margin:0 auto;
+}
+.home-content-tablecell h1.hero-brand{color:#fff;margin-bottom:1.6rem}
+.home-content-tablecell .hero-tagline{color:#ffd9a8;margin-bottom:3rem}
+#home .hero-logo{width:124px;height:124px;margin-bottom:2rem}
+@media only screen and (max-width:768px){
+  .home-content-tablecell h1.hero-brand,
+  .home-content-tablecell .hero-tagline{font-size:clamp(3.4rem,10vw,4.8rem)}
+  #home .hero-logo{width:96px;height:96px}
+}
