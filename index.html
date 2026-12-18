@@ -96,6 +96,7 @@
           <li><a href="stories.html" title="">Stories</a></li>
           <li><a href="mascots.html" title="">Mascots</a></li>
           <li><a href="franchise.html" title="Sri Shyam Kulfi Franchise">Franchise</a></li>
+          <li><a class="smoothscroll" href="#retail-events" title="Retail, Hotels, Restaurants and Events">Retail &amp; Events</a></li>
           <li><a class="smoothscroll" href="#contact" title="">Contact</a></li>
         </ul>
 
@@ -770,6 +771,39 @@
         </div>
       </div>
     </section>
+
+
+    <!-- coming soon slices retail hotels restaurants + enquiry -->
+    <section id="retail-events" style="padding:70px 20px;background:#fff7ed;color:#2a1810;">
+      <div style="max-width:980px;margin:0 auto;">
+        <div style="text-align:center;margin-bottom:28px;">
+          <h3 style="color:#c2410c;text-transform:uppercase;letter-spacing:2px;">விரைவில் வருகிறது · Coming Soon</h3>
+          <h2 style="color:#2a1810;font-size:3rem;line-height:1.25;">குல்ஃபி ஸ்லைஸ் — சில்லறை, ஹோட்டல் &amp; உணவகங்களுக்கு<br />Kulfi Slices for Retail, Hotels &amp; Restaurants</h2>
+          <p style="font-size:1.7rem;line-height:1.8;max-width:840px;margin:16px auto;">115g artisanal kulfi slices, Jain friendly &amp; gluten free, pure milk, no artificial preservatives. Malai Masti · Mango Masti · Rose — MRP ₹90. Roasted Badam · Kesar Pista · 8 in 1 — MRP ₹100.<br />சூப்பர் மார்க்கெட், ஹோட்டல், உணவகம், திருமணம் மற்றும் நிகழ்ச்சிகளுக்கு முன்பதிவு / விசாரணை செய்யவும். Register your interest for retail supply, hotel &amp; restaurant dessert menus, weddings and events.</p>
+        </div>
+        <div style="background:#ffffff;border:2px solid #ff7a00;border-radius:16px;padding:28px;box-shadow:0 10px 30px rgba(0,0,0,.10);">
+          <h3 style="text-align:center;color:#2a1810;margin-top:0;">எங்களைத் தொடர்பு கொள்ளவும் · Contact Us for Your Requirement</h3>
+          <p style="text-align:center;">விவரங்களை நிரப்பவும் — WhatsApp-ல் எங்களுக்கு அனுப்பப்படும்.<br />Fill this in and it will be sent to us on WhatsApp.</p>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;">
+            <label>பெயர் / Name *<input id="enq-name" autocomplete="name" style="display:block;width:100%;margin-top:6px;padding:12px;border:1px solid #ccc;border-radius:8px;"></label>
+            <label>மொபைல் / Phone (WhatsApp) *<input id="enq-phone" inputmode="tel" autocomplete="tel" maxlength="13" placeholder="10-digit mobile" style="display:block;width:100%;margin-top:6px;padding:12px;border:1px solid #ccc;border-radius:8px;"></label>
+            <label>மின்னஞ்சல் / Email<input id="enq-email" inputmode="email" autocomplete="email" style="display:block;width:100%;margin-top:6px;padding:12px;border:1px solid #ccc;border-radius:8px;"></label>
+            <label>வணிகம் / நிகழ்ச்சி வகை · Business / Event Type *<select id="enq-type" style="display:block;width:100%;margin-top:6px;padding:12px;border:1px solid #ccc;border-radius:8px;background:#fff;"><option value="">Select / தேர்வு செய்யவும்</option><option>Retail / Supermarket</option><option>Hotel</option><option>Restaurant / Cafe</option><option>Wedding / Event</option><option>Corporate / Office</option><option>Campus / Institution</option><option>Distributor</option><option>Other</option></select></label>
+            <label>நிகழ்ச்சி / தேவை தேதி · Event / Required Date<input id="enq-date" type="date" style="display:block;width:100%;margin-top:6px;padding:12px;border:1px solid #ccc;border-radius:8px;"></label>
+            <label>விருந்தினர்கள் / Guests (approx.)<input id="enq-guests" type="number" min="1" inputmode="numeric" style="display:block;width:100%;margin-top:6px;padding:12px;border:1px solid #ccc;border-radius:8px;"></label>
+            <label>அளவு / Quantity Needed (pcs)<input id="enq-qty" type="number" min="1" inputmode="numeric" style="display:block;width:100%;margin-top:6px;padding:12px;border:1px solid #ccc;border-radius:8px;"></label>
+            <label>இடம் / City &amp; Area<input id="enq-city" autocomplete="address-level2" style="display:block;width:100%;margin-top:6px;padding:12px;border:1px solid #ccc;border-radius:8px;"></label>
+          </div>
+          <label style="display:block;margin-top:14px;">உங்கள் தேவை / Your Requirement *<textarea id="enq-req" rows="4" placeholder="Flavours, slices/candies/falooda, freezer, delivery, budget..." style="display:block;width:100%;margin-top:6px;padding:12px;border:1px solid #ccc;border-radius:8px;"></textarea></label>
+          <p id="enq-msg" style="color:#b45309;font-weight:bold;text-align:center;"></p>
+          <p style="text-align:center;"><button type="button" onclick="sendEnquiry()" style="background:#25d366;color:#fff;border:none;padding:15px 30px;border-radius:999px;font-weight:bold;font-size:16px;cursor:pointer;">💬 WhatsApp-ல் அனுப்பவும் · Send Enquiry on WhatsApp</button></p>
+          <p style="text-align:center;margin-bottom:0;">Call <a href="tel:+919649086388">+91 96490 86388</a> · WhatsApp <a href="https://wa.me/918369041340">+91 83690 41340</a> · www.srishyamkulfi.in</p>
+        </div>
+      </div>
+    </section>
+    <script>
+    function sendEnquiry(){function v(id){return document.getElementById(id).value.trim().replace(/[|\n\r]/g,' ')}var name=v('enq-name');var ph=v('enq-phone').replace(/\D/g,'');if(ph.length===12&&ph.indexOf('91')===0)ph=ph.slice(2);if(ph.length===11&&ph.charAt(0)==='0')ph=ph.slice(1);var em=v('enq-email');var type=v('enq-type');var req=v('enq-req');var m=document.getElementById('enq-msg');function err(t){m.style.color='#b45309';m.textContent=t}if(name.length<2){err('⚠️ பெயரை உள்ளிடவும். / Please enter your name.');return}if(!/^[6-9]\d{9}$/.test(ph)){err('⚠️ சரியான 10 இலக்க மொபைல் எண்ணை உள்ளிடவும். / Please enter a valid 10-digit mobile number.');return}if(em&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){err('⚠️ சரியான மின்னஞ்சலை உள்ளிடவும். / Please enter a valid email.');return}if(!type){err('⚠️ வணிகம் / நிகழ்ச்சி வகையைத் தேர்வு செய்யவும். / Please select business / event type.');return}if(req.length<3){err('⚠️ உங்கள் தேவையை எழுதவும். / Please write your requirement.');return}var rows=['Retail / Hotel / Event Enquiry - Sri Shyam Kulfi','Name | '+name,'Phone | '+ph,'Email | '+(em||'-'),'Business/Event Type | '+type,'Event/Required Date | '+(v('enq-date')||'-'),'Guests | '+(v('enq-guests')||'-'),'Quantity Needed | '+(v('enq-qty')||'-'),'City/Area | '+(v('enq-city')||'-'),'Requirement | '+req,'Source | Website Coming Soon Slices'];window.open('https://wa.me/918369041340?text='+encodeURIComponent(rows.join('\n')),'_blank');m.style.color='#16a34a';m.textContent='✅ நன்றி! WhatsApp-ல் செய்தியை அனுப்பவும். / Thank you! Please press send in WhatsApp.'}
+    </script>
 
     <!-- stories teaser -->
     <section id="stories" class="stories-teaser">
